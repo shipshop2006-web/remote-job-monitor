@@ -642,3 +642,13 @@
 2026-11-27 17:50:16,408 [INFO] [NEW MATCH] Senior Energy Markets Analyst, PJM at Voltus — https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181
 2026-11-27 17:50:16,409 [INFO] [NEW MATCH] Developer Advocate - Network APIs at aduna — https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170
 2026-11-27 17:50:16,410 [INFO] === Run complete: 5 new matches out of 9 filtered ===
+2026-11-28 16:37:45,289 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-11-28 16:37:45,865 [INFO] Fetched 100 total job listings from API
+2026-11-28 16:37:45,869 [INFO] Filtered to 12 jobs matching keywords ['python', 'django', 'fastapi']
+2026-11-28 16:37:45,869 [INFO] [NEW MATCH] Senior Data Engineer at Lemon.io — https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229
+2026-11-28 16:37:45,871 [INFO] [NEW MATCH] Client Manager, Retail Collaboration at NielsenIQ — https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220
+2026-11-28 16:37:45,872 [INFO] [NEW MATCH] Founding Engineer at 3Y Health — https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213
+2026-11-28 16:37:45,873 [INFO] [NEW MATCH] Senior Software Engineer at 3Y Health — https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212
+2026-11-28 16:37:45,874 [INFO] [NEW MATCH] Software Engineer - Backend at Sardine — https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211
+2026-11-28 16:37:45,875 [INFO] [NEW MATCH] Senior Software Developer at Loopio Inc. — https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202
+2026-11-28 16:37:45,876 [INFO] === Run complete: 6 new matches out of 12 filtered ===
