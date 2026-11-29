@@ -652,3 +652,11 @@
 2026-11-28 16:37:45,874 [INFO] [NEW MATCH] Software Engineer - Backend at Sardine — https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211
 2026-11-28 16:37:45,875 [INFO] [NEW MATCH] Senior Software Developer at Loopio Inc. — https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202
 2026-11-28 16:37:45,876 [INFO] === Run complete: 6 new matches out of 12 filtered ===
+2026-11-29 16:43:11,039 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-11-29 16:43:11,579 [INFO] Fetched 100 total job listings from API
+2026-11-29 16:43:11,586 [INFO] Filtered to 16 jobs matching keywords ['python', 'django', 'fastapi']
+2026-11-29 16:43:11,586 [INFO] [NEW MATCH] Senior Solution Engineer at Snowflake — https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244
+2026-11-29 16:43:11,589 [INFO] [NEW MATCH] Senior Data Engineer - Real Estate at Truelogic Software — https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237
+2026-11-29 16:43:11,591 [INFO] [NEW MATCH] Senior Data Engineer - Real Estate - Brazil at Truelogic Software — https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236
+2026-11-29 16:43:11,592 [INFO] [NEW MATCH] Data Scientist, Enterprise Analytics at GitLab — https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232
+2026-11-29 16:43:11,595 [INFO] === Run complete: 4 new matches out of 16 filtered ===
