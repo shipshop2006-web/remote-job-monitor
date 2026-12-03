@@ -674,3 +674,11 @@
 2026-12-02 05:23:41,551 [INFO] [NEW MATCH] Intermediate Backend Engineer at GitLab — https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367
 2026-12-02 05:23:41,552 [INFO] [NEW MATCH] Principal AI Architect â OleOle at Travoom — https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353
 2026-12-02 05:23:41,555 [INFO] === Run complete: 4 new matches out of 20 filtered ===
+2026-12-03 09:48:58,887 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-03 09:48:59,314 [INFO] Fetched 100 total job listings from API
+2026-12-03 09:48:59,320 [INFO] Filtered to 17 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-03 09:48:59,321 [INFO] [NEW MATCH] Senior Applied AI Specialist at LaunchDarkly — https://remoteOK.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431
+2026-12-03 09:48:59,323 [INFO] [NEW MATCH] Software Engineer,  Financial Operations Engineering at Warner Music Group — https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423
+2026-12-03 09:48:59,324 [INFO] [NEW MATCH] Manager of Solutions Architecture at Semgrep — https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408
+2026-12-03 09:48:59,325 [INFO] [NEW MATCH] Staff Data Scientist - Core Revenue Retention at HighLevel — https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381
+2026-12-03 09:48:59,327 [INFO] === Run complete: 4 new matches out of 17 filtered ===
