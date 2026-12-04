@@ -682,3 +682,14 @@
 2026-12-03 09:48:59,324 [INFO] [NEW MATCH] Manager of Solutions Architecture at Semgrep — https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408
 2026-12-03 09:48:59,325 [INFO] [NEW MATCH] Staff Data Scientist - Core Revenue Retention at HighLevel — https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381
 2026-12-03 09:48:59,327 [INFO] === Run complete: 4 new matches out of 17 filtered ===
+2026-12-04 16:39:10,128 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-04 16:39:10,640 [INFO] Fetched 100 total job listings from API
+2026-12-04 16:39:10,645 [INFO] Filtered to 11 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-04 16:39:10,645 [INFO] [NEW MATCH] Technical Project Manager, Commercial Integrations at QIMA — https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526
+2026-12-04 16:39:10,647 [INFO] [NEW MATCH] Applied Scientist at ONE — https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515
+2026-12-04 16:39:10,647 [INFO] [NEW MATCH] Strategic Compensation & Total Rewards Analyst at Tailscale — https://remoteOK.com/remote-jobs/remote-strategic-compensation-total-rewards-analyst-tailscale-1138502
+2026-12-04 16:39:10,648 [INFO] [NEW MATCH] Staff Software Engineer at Freenome — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495
+2026-12-04 16:39:10,649 [INFO] [NEW MATCH] Marketing Insights Analyst, Growth Marketing at Coinbase — https://remoteOK.com/remote-jobs/remote-marketing-insights-analyst-growth-marketing-coinbase-1138466
+2026-12-04 16:39:10,649 [INFO] [NEW MATCH] Technical Account Manager at Twilio — https://remoteOK.com/remote-jobs/remote-technical-account-manager-twilio-1138462
+2026-12-04 16:39:10,650 [INFO] [NEW MATCH] Senior Machine Learning Engineer, Personalization at Spotify — https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452
+2026-12-04 16:39:10,651 [INFO] === Run complete: 7 new matches out of 11 filtered ===
