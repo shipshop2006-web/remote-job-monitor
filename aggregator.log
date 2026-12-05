@@ -693,3 +693,15 @@
 2026-12-04 16:39:10,649 [INFO] [NEW MATCH] Technical Account Manager at Twilio — https://remoteOK.com/remote-jobs/remote-technical-account-manager-twilio-1138462
 2026-12-04 16:39:10,650 [INFO] [NEW MATCH] Senior Machine Learning Engineer, Personalization at Spotify — https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452
 2026-12-04 16:39:10,651 [INFO] === Run complete: 7 new matches out of 11 filtered ===
+2026-12-05 16:48:43,960 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-05 16:48:44,801 [INFO] Fetched 99 total job listings from API
+2026-12-05 16:48:44,806 [INFO] Filtered to 15 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-05 16:48:44,807 [INFO] [NEW MATCH] Senior Staff Engineer at Nagarro — https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574
+2026-12-05 16:48:44,808 [INFO] [NEW MATCH] Senior Technical Account Manager - Travel Supply at Hopper — https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-travel-supply-hopper-1138562
+2026-12-05 16:48:44,809 [INFO] [NEW MATCH] Device Fingerprint - Researcher at Sardine — https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560
+2026-12-05 16:48:44,810 [INFO] [NEW MATCH] Software Engineer, Developer Relations at Vultr — https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556
+2026-12-05 16:48:44,811 [INFO] [NEW MATCH] Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply at Hopper — https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552
+2026-12-05 16:48:44,812 [INFO] [NEW MATCH] Engineering Manager, Reddit Perspectives at Reddit — https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548
+2026-12-05 16:48:44,814 [INFO] [NEW MATCH] Senior Data Scientist, Platform at Coinbase — https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547
+2026-12-05 16:48:44,815 [INFO] [NEW MATCH] Infrastructure Engineer at Maximum Technologies, Inc. — https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532
+2026-12-05 16:48:44,817 [INFO] === Run complete: 8 new matches out of 15 filtered ===
