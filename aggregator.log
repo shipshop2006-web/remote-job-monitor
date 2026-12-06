@@ -705,3 +705,13 @@
 2026-12-05 16:48:44,814 [INFO] [NEW MATCH] Senior Data Scientist, Platform at Coinbase — https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547
 2026-12-05 16:48:44,815 [INFO] [NEW MATCH] Infrastructure Engineer at Maximum Technologies, Inc. — https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532
 2026-12-05 16:48:44,817 [INFO] === Run complete: 8 new matches out of 15 filtered ===
+2026-12-06 16:48:59,309 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-06 16:48:59,974 [INFO] Fetched 99 total job listings from API
+2026-12-06 16:48:59,981 [INFO] Filtered to 18 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-06 16:48:59,982 [INFO] [NEW MATCH] QA Lead, AI Quality Engineering at Urrly — https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629
+2026-12-06 16:48:59,983 [INFO] [NEW MATCH] Director, Strategy & Operations at Urrly — https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628
+2026-12-06 16:48:59,985 [INFO] [NEW MATCH] LATAM - Jr Solutions Developer at Ruvixx — https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621
+2026-12-06 16:48:59,986 [INFO] [NEW MATCH] Site Reliability Engineer (AWS & GCP) at Miratech — https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618
+2026-12-06 16:48:59,987 [INFO] [NEW MATCH] Threat Intelligence Analyst, Asset Tracer at TRM Labs — https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602
+2026-12-06 16:48:59,988 [INFO] [NEW MATCH] Threat Intelligence Analyst, All Source at TRM Labs — https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596
+2026-12-06 16:48:59,991 [INFO] === Run complete: 6 new matches out of 18 filtered ===
