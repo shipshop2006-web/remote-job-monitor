@@ -715,3 +715,12 @@
 2026-12-06 16:48:59,987 [INFO] [NEW MATCH] Threat Intelligence Analyst, Asset Tracer at TRM Labs — https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602
 2026-12-06 16:48:59,988 [INFO] [NEW MATCH] Threat Intelligence Analyst, All Source at TRM Labs — https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596
 2026-12-06 16:48:59,991 [INFO] === Run complete: 6 new matches out of 18 filtered ===
+2026-12-07 21:24:34,946 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-07 21:24:35,569 [INFO] Fetched 99 total job listings from API
+2026-12-07 21:24:35,573 [INFO] Filtered to 18 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-07 21:24:35,573 [INFO] [NEW MATCH] Data Scientist, Equity Research at CFRA Research — https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676
+2026-12-07 21:24:35,575 [INFO] [NEW MATCH] Staff DevOps Engineer at ProphetX — https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675
+2026-12-07 21:24:35,576 [INFO] [NEW MATCH] Implementation Engineer - Contract at Intermedia — https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670
+2026-12-07 21:24:35,577 [INFO] [NEW MATCH] Staff Software Engineer at AECOM — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655
+2026-12-07 21:24:35,578 [INFO] [NEW MATCH] Solutions Architect, Onchain Compliance - EMEA at TRM Labs — https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647
+2026-12-07 21:24:35,580 [INFO] === Run complete: 5 new matches out of 18 filtered ===
