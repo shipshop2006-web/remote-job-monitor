@@ -724,3 +724,8 @@
 2026-12-07 21:24:35,577 [INFO] [NEW MATCH] Staff Software Engineer at AECOM — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655
 2026-12-07 21:24:35,578 [INFO] [NEW MATCH] Solutions Architect, Onchain Compliance - EMEA at TRM Labs — https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647
 2026-12-07 21:24:35,580 [INFO] === Run complete: 5 new matches out of 18 filtered ===
+2026-12-08 20:00:40,689 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-08 20:00:41,301 [INFO] Fetched 100 total job listings from API
+2026-12-08 20:00:41,308 [INFO] Filtered to 12 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-08 20:00:41,308 [INFO] [NEW MATCH] Senior Solution Engineer, Healthcare & Life Science at Snowflake — https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726
+2026-12-08 20:00:41,312 [INFO] === Run complete: 1 new matches out of 12 filtered ===
