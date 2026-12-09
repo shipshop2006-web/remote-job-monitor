@@ -729,3 +729,14 @@
 2026-12-08 20:00:41,308 [INFO] Filtered to 12 jobs matching keywords ['python', 'django', 'fastapi']
 2026-12-08 20:00:41,308 [INFO] [NEW MATCH] Senior Solution Engineer, Healthcare & Life Science at Snowflake — https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726
 2026-12-08 20:00:41,312 [INFO] === Run complete: 1 new matches out of 12 filtered ===
+2026-12-09 23:04:37,546 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-09 23:04:38,070 [INFO] Fetched 100 total job listings from API
+2026-12-09 23:04:38,076 [INFO] Filtered to 14 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-09 23:04:38,077 [INFO] [NEW MATCH] FX Artist at Pitch Black Creative — https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773
+2026-12-09 23:04:38,079 [INFO] [NEW MATCH] Platform Software Engineer - Staff/Principal at Seeq — https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762
+2026-12-09 23:04:38,080 [INFO] [NEW MATCH] DevOps Engineer - Voice at Intermedia — https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759
+2026-12-09 23:04:38,082 [INFO] [NEW MATCH] Team Lead, DevOps Engineer (Unite Services) at Intermedia — https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758
+2026-12-09 23:04:38,083 [INFO] [NEW MATCH] Senior FIPS Security Evaluator at SGS — https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754
+2026-12-09 23:04:38,084 [INFO] [NEW MATCH] Strategic Solutions Engineer, East at Glean — https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745
+2026-12-09 23:04:38,086 [INFO] [NEW MATCH] Architect, Software Engineering at Twilio — https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742
+2026-12-09 23:04:38,087 [INFO] === Run complete: 7 new matches out of 14 filtered ===
