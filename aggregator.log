@@ -740,3 +740,12 @@
 2026-12-09 23:04:38,084 [INFO] [NEW MATCH] Strategic Solutions Engineer, East at Glean — https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745
 2026-12-09 23:04:38,086 [INFO] [NEW MATCH] Architect, Software Engineering at Twilio — https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742
 2026-12-09 23:04:38,087 [INFO] === Run complete: 7 new matches out of 14 filtered ===
+2026-12-11 01:05:55,304 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-11 01:05:55,972 [INFO] Fetched 100 total job listings from API
+2026-12-11 01:05:55,979 [INFO] Filtered to 12 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-11 01:05:55,979 [INFO] [NEW MATCH] Technical Support Engineer Contract at CertifyOS — https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829
+2026-12-11 01:05:55,982 [INFO] [NEW MATCH] Product Solutions Engineer at Oscilar — https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825
+2026-12-11 01:05:55,983 [INFO] [NEW MATCH] Senior Detection Engineer at Graylog — https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820
+2026-12-11 01:05:55,984 [INFO] [NEW MATCH] AI Research Engineer (Multi-Modal Agents) at Tether Operations Limited — https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810
+2026-12-11 01:05:55,986 [INFO] [NEW MATCH] Core Systems Automation Engineer at Intermedia — https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803
+2026-12-11 01:05:55,990 [INFO] === Run complete: 5 new matches out of 12 filtered ===
