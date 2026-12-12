@@ -749,3 +749,9 @@
 2026-12-11 01:05:55,984 [INFO] [NEW MATCH] AI Research Engineer (Multi-Modal Agents) at Tether Operations Limited — https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810
 2026-12-11 01:05:55,986 [INFO] [NEW MATCH] Core Systems Automation Engineer at Intermedia — https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803
 2026-12-11 01:05:55,990 [INFO] === Run complete: 5 new matches out of 12 filtered ===
+2026-12-12 01:09:31,456 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-12 01:09:31,838 [INFO] Fetched 100 total job listings from API
+2026-12-12 01:09:31,842 [INFO] Filtered to 14 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-12 01:09:31,843 [INFO] [NEW MATCH] Senior Security AI Solutions Engineer at The Nielsen Company — https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844
+2026-12-12 01:09:31,844 [INFO] [NEW MATCH] Staff Software Engineer - Data Platform & Entity Resolution at 6sense — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839
+2026-12-12 01:09:31,845 [INFO] === Run complete: 2 new matches out of 14 filtered ===
