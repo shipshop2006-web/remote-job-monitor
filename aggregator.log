@@ -761,3 +761,10 @@
 2026-12-12 23:41:22,948 [INFO] [NEW MATCH] Senior Software Engineer (Backend, C#/.NET) at Climavision — https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880
 2026-12-12 23:41:22,951 [INFO] [NEW MATCH] Client Success Engineer at Lucidworks — https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876
 2026-12-12 23:41:22,953 [INFO] === Run complete: 2 new matches out of 14 filtered ===
+2026-12-13 23:29:17,691 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-13 23:29:18,170 [INFO] Fetched 100 total job listings from API
+2026-12-13 23:29:18,175 [INFO] Filtered to 12 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-13 23:29:18,175 [INFO] [NEW MATCH] Fraud Intelligence Analyst, Healthcare at SentiLink — https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899
+2026-12-13 23:29:18,177 [INFO] [NEW MATCH] Fraud Intelligence Analyst, AML at SentiLink — https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898
+2026-12-13 23:29:18,178 [INFO] [NEW MATCH] Fraud Intelligence Analyst, Public Sector at SentiLink — https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897
+2026-12-13 23:29:18,180 [INFO] === Run complete: 3 new matches out of 12 filtered ===
