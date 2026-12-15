@@ -768,3 +768,10 @@
 2026-12-13 23:29:18,177 [INFO] [NEW MATCH] Fraud Intelligence Analyst, AML at SentiLink — https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898
 2026-12-13 23:29:18,178 [INFO] [NEW MATCH] Fraud Intelligence Analyst, Public Sector at SentiLink — https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897
 2026-12-13 23:29:18,180 [INFO] === Run complete: 3 new matches out of 12 filtered ===
+2026-12-15 04:29:06,238 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-15 04:29:06,851 [INFO] Fetched 100 total job listings from API
+2026-12-15 04:29:06,858 [INFO] Filtered to 12 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-15 04:29:06,858 [INFO] [NEW MATCH] AI Software Engineer at Ensono — https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911
+2026-12-15 04:29:06,860 [INFO] [NEW MATCH] Staff Backend Engineer, SF Extensibility and Ecosystem at GitLab — https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909
+2026-12-15 04:29:06,861 [INFO] [NEW MATCH] Senior IT Systems Engineer at Pantheon Systems, Inc — https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904
+2026-12-15 04:29:06,863 [INFO] === Run complete: 3 new matches out of 12 filtered ===
