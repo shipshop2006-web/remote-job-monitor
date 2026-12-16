@@ -775,3 +775,11 @@
 2026-12-15 04:29:06,860 [INFO] [NEW MATCH] Staff Backend Engineer, SF Extensibility and Ecosystem at GitLab — https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909
 2026-12-15 04:29:06,861 [INFO] [NEW MATCH] Senior IT Systems Engineer at Pantheon Systems, Inc — https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904
 2026-12-15 04:29:06,863 [INFO] === Run complete: 3 new matches out of 12 filtered ===
+2026-12-16 03:28:25,669 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-16 03:28:26,079 [INFO] Fetched 100 total job listings from API
+2026-12-16 03:28:26,083 [INFO] Filtered to 15 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-16 03:28:26,084 [INFO] [NEW MATCH] Engineering - Internal AI Transformation at ElevenLabs — https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974
+2026-12-16 03:28:26,085 [INFO] [NEW MATCH] Safety Engineer (Backend Leaning) at ElevenLabs — https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972
+2026-12-16 03:28:26,086 [INFO] [NEW MATCH] Splunk SOAR Engineer II at UV Cyber — https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965
+2026-12-16 03:28:26,086 [INFO] [NEW MATCH] Ontologist [gn] | Actian Ontology Lab at actian — https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922
+2026-12-16 03:28:26,087 [INFO] === Run complete: 4 new matches out of 15 filtered ===
