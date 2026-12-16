@@ -783,3 +783,12 @@
 2026-12-16 03:28:26,086 [INFO] [NEW MATCH] Splunk SOAR Engineer II at UV Cyber — https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965
 2026-12-16 03:28:26,086 [INFO] [NEW MATCH] Ontologist [gn] | Actian Ontology Lab at actian — https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922
 2026-12-16 03:28:26,087 [INFO] === Run complete: 4 new matches out of 15 filtered ===
+2026-12-16 18:38:52,999 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-16 18:38:53,681 [INFO] Fetched 100 total job listings from API
+2026-12-16 18:38:53,686 [INFO] Filtered to 15 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-16 18:38:53,687 [INFO] [NEW MATCH] Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales | at BrowserStack — https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002
+2026-12-16 18:38:53,688 [INFO] [NEW MATCH] Senior Applied Research Scientist â Computational Geometry and Meshing at NVIDIA — https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992
+2026-12-16 18:38:53,690 [INFO] [NEW MATCH] Senior Reliability Engineer, DGX Cloud at NVIDIA — https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991
+2026-12-16 18:38:53,691 [INFO] [NEW MATCH] Senior Forward Deployed Engineer, Post-Training at NVIDIA — https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990
+2026-12-16 18:38:53,692 [INFO] [NEW MATCH] Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales at BrowserStack — https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
+2026-12-16 18:38:53,693 [INFO] === Run complete: 5 new matches out of 15 filtered ===
