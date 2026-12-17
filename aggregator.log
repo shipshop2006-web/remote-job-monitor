@@ -792,3 +792,9 @@
 2026-12-16 18:38:53,691 [INFO] [NEW MATCH] Senior Forward Deployed Engineer, Post-Training at NVIDIA — https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990
 2026-12-16 18:38:53,692 [INFO] [NEW MATCH] Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales at BrowserStack — https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
 2026-12-16 18:38:53,693 [INFO] === Run complete: 5 new matches out of 15 filtered ===
+2026-12-17 14:51:48,417 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-17 14:51:48,938 [INFO] Fetched 100 total job listings from API
+2026-12-17 14:51:48,945 [INFO] Filtered to 15 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-17 14:51:48,945 [INFO] [NEW MATCH] Principal Technical Support Engineer at Red Hat — https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062
+2026-12-17 14:51:48,947 [INFO] [NEW MATCH] HealthShare Engineer (Remote Opportunity) at VetsEZ — https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034
+2026-12-17 14:51:48,950 [INFO] === Run complete: 2 new matches out of 15 filtered ===
