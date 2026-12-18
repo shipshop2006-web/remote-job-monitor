@@ -798,3 +798,10 @@
 2026-12-17 14:51:48,945 [INFO] [NEW MATCH] Principal Technical Support Engineer at Red Hat — https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062
 2026-12-17 14:51:48,947 [INFO] [NEW MATCH] HealthShare Engineer (Remote Opportunity) at VetsEZ — https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034
 2026-12-17 14:51:48,950 [INFO] === Run complete: 2 new matches out of 15 filtered ===
+2026-12-18 14:40:15,113 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-18 14:40:15,584 [INFO] Fetched 100 total job listings from API
+2026-12-18 14:40:15,591 [INFO] Filtered to 16 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-18 14:40:15,592 [INFO] [NEW MATCH] Senior Teamcenter Application Support Engineer at Unisys — https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098
+2026-12-18 14:40:15,594 [INFO] [NEW MATCH] Staff Software Engineer, Full Stack at NVIDIA — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093
+2026-12-18 14:40:15,595 [INFO] [NEW MATCH] Service Operations Lead at Valsoft Corporation — https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083
+2026-12-18 14:40:15,597 [INFO] === Run complete: 3 new matches out of 16 filtered ===
