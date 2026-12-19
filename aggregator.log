@@ -805,3 +805,9 @@
 2026-12-18 14:40:15,594 [INFO] [NEW MATCH] Staff Software Engineer, Full Stack at NVIDIA — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093
 2026-12-18 14:40:15,595 [INFO] [NEW MATCH] Service Operations Lead at Valsoft Corporation — https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083
 2026-12-18 14:40:15,597 [INFO] === Run complete: 3 new matches out of 16 filtered ===
+2026-12-19 13:51:26,389 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-19 13:51:27,245 [INFO] Fetched 99 total job listings from API
+2026-12-19 13:51:27,251 [INFO] Filtered to 14 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-19 13:51:27,252 [INFO] [NEW MATCH] Senior Backend Engineer (Python), AI Platform: AI Model Services at GitLab — https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129
+2026-12-19 13:51:27,254 [INFO] [NEW MATCH] Director, Data Science at Calm.com — https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127
+2026-12-19 13:51:27,256 [INFO] === Run complete: 2 new matches out of 14 filtered ===
