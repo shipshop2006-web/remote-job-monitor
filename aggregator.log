@@ -811,3 +811,11 @@
 2026-12-19 13:51:27,252 [INFO] [NEW MATCH] Senior Backend Engineer (Python), AI Platform: AI Model Services at GitLab — https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129
 2026-12-19 13:51:27,254 [INFO] [NEW MATCH] Director, Data Science at Calm.com — https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127
 2026-12-19 13:51:27,256 [INFO] === Run complete: 2 new matches out of 14 filtered ===
+2026-12-20 14:04:20,468 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-20 14:04:20,933 [INFO] Fetched 99 total job listings from API
+2026-12-20 14:04:20,938 [INFO] Filtered to 11 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-20 14:04:20,938 [INFO] [NEW MATCH] Principal Security Engineer â Threat Detection & Response at CDW — https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278
+2026-12-20 14:04:20,940 [INFO] [NEW MATCH] Onboarding Engineer - MEXICO at CDW — https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277
+2026-12-20 14:04:20,940 [INFO] [NEW MATCH] Software Engineer III - AI SDLC Engineer (Remote) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276
+2026-12-20 14:04:20,941 [INFO] [NEW MATCH] Senior Business Engineer - Ads at Reddit — https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255
+2026-12-20 14:04:20,942 [INFO] === Run complete: 4 new matches out of 11 filtered ===
