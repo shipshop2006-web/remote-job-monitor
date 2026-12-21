@@ -819,3 +819,11 @@
 2026-12-20 14:04:20,940 [INFO] [NEW MATCH] Software Engineer III - AI SDLC Engineer (Remote) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276
 2026-12-20 14:04:20,941 [INFO] [NEW MATCH] Senior Business Engineer - Ads at Reddit — https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255
 2026-12-20 14:04:20,942 [INFO] === Run complete: 4 new matches out of 11 filtered ===
+2026-12-21 17:34:41,508 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-21 17:34:42,112 [INFO] Fetched 99 total job listings from API
+2026-12-21 17:34:42,118 [INFO] Filtered to 13 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-21 17:34:42,118 [INFO] [NEW MATCH] Staff Engineer / Tech Lead- HazardHub at Guidewire — https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336
+2026-12-21 17:34:42,157 [INFO] [NEW MATCH] Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud at NVIDIA — https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306
+2026-12-21 17:34:42,158 [INFO] [NEW MATCH] Backend Engineer III, User Safety at Reddit — https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298
+2026-12-21 17:34:42,159 [INFO] [NEW MATCH] Staff Backend Engineer (Python), AI Platform: Evaluations at GitLab — https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294
+2026-12-21 17:34:42,213 [INFO] === Run complete: 4 new matches out of 13 filtered ===
