@@ -827,3 +827,10 @@
 2026-12-21 17:34:42,158 [INFO] [NEW MATCH] Backend Engineer III, User Safety at Reddit — https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298
 2026-12-21 17:34:42,159 [INFO] [NEW MATCH] Staff Backend Engineer (Python), AI Platform: Evaluations at GitLab — https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294
 2026-12-21 17:34:42,213 [INFO] === Run complete: 4 new matches out of 13 filtered ===
+2026-12-22 15:33:27,549 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-22 15:33:28,078 [INFO] Fetched 99 total job listings from API
+2026-12-22 15:33:28,084 [INFO] Filtered to 13 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-22 15:33:28,085 [INFO] [NEW MATCH] Sr. Automation QA Engineer at Thomson Reuters — https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357
+2026-12-22 15:33:28,087 [INFO] [NEW MATCH] Manager/Senior Manager, Forward Deployed Engineering at Databricks — https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346
+2026-12-22 15:33:28,088 [INFO] [NEW MATCH] Senior Manager, Software Engineering at Freenome — https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343
+2026-12-22 15:33:28,090 [INFO] === Run complete: 3 new matches out of 13 filtered ===
