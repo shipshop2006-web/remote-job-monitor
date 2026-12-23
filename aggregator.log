@@ -834,3 +834,16 @@
 2026-12-22 15:33:28,087 [INFO] [NEW MATCH] Manager/Senior Manager, Forward Deployed Engineering at Databricks — https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346
 2026-12-22 15:33:28,088 [INFO] [NEW MATCH] Senior Manager, Software Engineering at Freenome — https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343
 2026-12-22 15:33:28,090 [INFO] === Run complete: 3 new matches out of 13 filtered ===
+2026-12-23 15:29:56,697 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-23 15:29:57,298 [INFO] Fetched 100 total job listings from API
+2026-12-23 15:29:57,305 [INFO] Filtered to 20 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-23 15:29:57,305 [INFO] [NEW MATCH] Sr. Data Scientist II, Applied AI/ML (Remote) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400
+2026-12-23 15:29:57,307 [INFO] [NEW MATCH] Staff Software Engineer - Procurement Integrations at agiloft — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391
+2026-12-23 15:29:57,308 [INFO] [NEW MATCH] DevOps Engineer (Remote Opportunity) at Mind Computing — https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382
+2026-12-23 15:29:57,309 [INFO] [NEW MATCH] AWS Developer (Remote Opportunity) at Mind Computing — https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381
+2026-12-23 15:29:57,310 [INFO] [NEW MATCH] Principal Analyst, Actuarial Services at Reveleer — https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379
+2026-12-23 15:29:57,311 [INFO] [NEW MATCH] Quality Engineer II at AllTrails — https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378
+2026-12-23 15:29:57,312 [INFO] [NEW MATCH] GTM Data Lead at ClickHouse — https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375
+2026-12-23 15:29:57,313 [INFO] [NEW MATCH] Marketing Data Lead at ClickHouse — https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372
+2026-12-23 15:29:57,314 [INFO] [NEW MATCH] Incident Response Analyst at UV Cyber — https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366
+2026-12-23 15:29:57,316 [INFO] === Run complete: 9 new matches out of 20 filtered ===
