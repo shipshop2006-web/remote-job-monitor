@@ -847,3 +847,16 @@
 2026-12-23 15:29:57,313 [INFO] [NEW MATCH] Marketing Data Lead at ClickHouse — https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372
 2026-12-23 15:29:57,314 [INFO] [NEW MATCH] Incident Response Analyst at UV Cyber — https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366
 2026-12-23 15:29:57,316 [INFO] === Run complete: 9 new matches out of 20 filtered ===
+2026-12-24 15:25:48,558 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-24 15:25:49,136 [INFO] Fetched 100 total job listings from API
+2026-12-24 15:25:49,142 [INFO] Filtered to 25 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-24 15:25:49,142 [INFO] [NEW MATCH] System Software Integration and CI Engineer at NVIDIA — https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457
+2026-12-24 15:25:49,171 [INFO] [NEW MATCH] Senior Contract Lifecycle Management Administrator at NVIDIA — https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455
+2026-12-24 15:25:49,172 [INFO] [NEW MATCH] Implementation Engineer - Identity Threat Detection & Response (Remote, IND) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453
+2026-12-24 15:25:49,176 [INFO] [NEW MATCH] Senior Forward Deployed Engineer at Vultr — https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451
+2026-12-24 15:25:49,193 [INFO] [NEW MATCH] Senior Staff Software Engineer (R14418) at Oportun — https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447
+2026-12-24 15:25:49,202 [INFO] [NEW MATCH] Staff Software Engineer - Backend at agiloft — https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441
+2026-12-24 15:25:49,207 [INFO] [NEW MATCH] Monitoring Engineer at Unisys — https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430
+2026-12-24 15:25:49,209 [INFO] [NEW MATCH] Senior Data Scientist, Go-To-Market Strategy & Transformation at Red Hat — https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424
+2026-12-24 15:25:49,210 [INFO] [NEW MATCH] Tech Solutions Specialist at eBay — https://remoteOK.com/remote-jobs/remote-tech-solutions-specialist-ebay-1139418
+2026-12-24 15:25:49,214 [INFO] === Run complete: 9 new matches out of 25 filtered ===
