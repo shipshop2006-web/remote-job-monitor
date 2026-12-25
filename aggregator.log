@@ -860,3 +860,17 @@
 2026-12-24 15:25:49,209 [INFO] [NEW MATCH] Senior Data Scientist, Go-To-Market Strategy & Transformation at Red Hat — https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424
 2026-12-24 15:25:49,210 [INFO] [NEW MATCH] Tech Solutions Specialist at eBay — https://remoteOK.com/remote-jobs/remote-tech-solutions-specialist-ebay-1139418
 2026-12-24 15:25:49,214 [INFO] === Run complete: 9 new matches out of 25 filtered ===
+2026-12-25 15:28:14,781 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-25 15:28:15,236 [INFO] Fetched 100 total job listings from API
+2026-12-25 15:28:15,242 [INFO] Filtered to 27 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-25 15:28:15,243 [INFO] [NEW MATCH] Principal Biostatistician - Biomarker - Anywhere in Europe at Syneos Health — https://remoteOK.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514
+2026-12-25 15:28:15,245 [INFO] [NEW MATCH] AI/ML Engineer at Solvative — https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508
+2026-12-25 15:28:15,246 [INFO] [NEW MATCH] CUDA Python Technical Product Manager at NVIDIA — https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507
+2026-12-25 15:28:15,247 [INFO] [NEW MATCH] Customer Reliability Engineer at Vultr — https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500
+2026-12-25 15:28:15,248 [INFO] [NEW MATCH] Senior Customer Reliability Engineer at Vultr — https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498
+2026-12-25 15:28:15,249 [INFO] [NEW MATCH] Resident Network Engineer at Vultr — https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497
+2026-12-25 15:28:15,250 [INFO] [NEW MATCH] Senior Security Engineer at Think Ahead — https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489
+2026-12-25 15:28:15,252 [INFO] [NEW MATCH] Solution Architect - US at Stardog — https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488
+2026-12-25 15:28:15,253 [INFO] [NEW MATCH] Senior Linux Security Engineer at eBay — https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484
+2026-12-25 15:28:15,254 [INFO] [NEW MATCH] Principal Solutions Engineer, Amazon Connect at CDW — https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476
+2026-12-25 15:28:15,257 [INFO] === Run complete: 10 new matches out of 27 filtered ===
