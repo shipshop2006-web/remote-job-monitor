@@ -874,3 +874,9 @@
 2026-12-25 15:28:15,253 [INFO] [NEW MATCH] Senior Linux Security Engineer at eBay — https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484
 2026-12-25 15:28:15,254 [INFO] [NEW MATCH] Principal Solutions Engineer, Amazon Connect at CDW — https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476
 2026-12-25 15:28:15,257 [INFO] === Run complete: 10 new matches out of 27 filtered ===
+2026-12-26 14:40:26,635 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-26 14:40:27,103 [INFO] Fetched 100 total job listings from API
+2026-12-26 14:40:27,110 [INFO] Filtered to 25 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-26 14:40:27,110 [INFO] [NEW MATCH] Platform Professional Services Architect (Remote, MEX) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527
+2026-12-26 14:40:27,113 [INFO] [NEW MATCH] Senior Revenue Analytics Analyst at GitLab — https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522
+2026-12-26 14:40:27,118 [INFO] === Run complete: 2 new matches out of 25 filtered ===
