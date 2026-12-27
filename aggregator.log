@@ -880,3 +880,8 @@
 2026-12-26 14:40:27,110 [INFO] [NEW MATCH] Platform Professional Services Architect (Remote, MEX) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527
 2026-12-26 14:40:27,113 [INFO] [NEW MATCH] Senior Revenue Analytics Analyst at GitLab — https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522
 2026-12-26 14:40:27,118 [INFO] === Run complete: 2 new matches out of 25 filtered ===
+2026-12-27 15:04:08,537 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-27 15:04:09,107 [INFO] Fetched 100 total job listings from API
+2026-12-27 15:04:09,112 [INFO] Filtered to 24 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-27 15:04:09,112 [INFO] [NEW MATCH] Professional Services Technical Operations Engineer- Agentic AI (Remote) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534
+2026-12-27 15:04:09,114 [INFO] === Run complete: 1 new matches out of 24 filtered ===
