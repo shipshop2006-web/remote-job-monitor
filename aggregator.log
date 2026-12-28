@@ -885,3 +885,7 @@
 2026-12-27 15:04:09,112 [INFO] Filtered to 24 jobs matching keywords ['python', 'django', 'fastapi']
 2026-12-27 15:04:09,112 [INFO] [NEW MATCH] Professional Services Technical Operations Engineer- Agentic AI (Remote) at CrowdStrike — https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534
 2026-12-27 15:04:09,114 [INFO] === Run complete: 1 new matches out of 24 filtered ===
+2026-12-28 18:33:07,579 [INFO] === Starting job aggregator run (keywords=['python', 'django', 'fastapi']) ===
+2026-12-28 18:33:08,099 [INFO] Fetched 100 total job listings from API
+2026-12-28 18:33:08,108 [INFO] Filtered to 23 jobs matching keywords ['python', 'django', 'fastapi']
+2026-12-28 18:33:08,112 [INFO] === Run complete: 0 new matches out of 23 filtered ===
